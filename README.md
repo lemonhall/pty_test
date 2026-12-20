@@ -59,3 +59,7 @@ RUN_PTY_INTEGRATION=1 npm test
 
 如果你更想要类似 SKILL 里 `process action:*` 的风格，可以用 `ProcessManager`（提供 `list/poll/log/write/send-keys/submit/paste/kill/clear/remove`）：
 - `npm run example:process-like`
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
